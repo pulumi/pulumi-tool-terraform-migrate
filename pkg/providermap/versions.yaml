@@ -1,5 +1,15 @@
 bridged:
     aiven:
+        - pulumi: v6.62.2
+          upstream: v4.65.1
+        - pulumi: v6.62.1
+          upstream: v4.65.0
+        - pulumi: v6.62.0
+          upstream: v4.65.0
+        - pulumi: v6.61.1
+          upstream: v4.64.0
+        - pulumi: v6.61.0
+          upstream: v4.64.0
         - pulumi: v6.60.0
           upstream: v4.63.0
         - pulumi: v6.59.0
@@ -299,6 +309,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     akamai:
+        - pulumi: v12.1.2
+          upstream: v11.1.0
+        - pulumi: v12.1.1
+          upstream: v11.1.0
         - pulumi: v12.1.0
           upstream: v11.1.0
         - pulumi: v12.0.0
@@ -434,6 +448,14 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     alicloud:
+        - pulumi: v4.0.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.0.0
+          upstream: v2.0.0
+        - pulumi: v3.109.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v3.109.0
+          upstream: v1.294.0
         - pulumi: v3.108.0
           upstream: v1.293.0
         - pulumi: v3.107.0
@@ -817,6 +839,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     archive:
+        - pulumi: v0.5.4
+          upstream: v2.8.1
+        - pulumi: v0.5.3
+          upstream: v2.8.1
         - pulumi: v0.5.2
           upstream: v2.8.1
         - pulumi: v0.5.1
@@ -864,6 +890,10 @@ bridged:
         - pulumi: v0.0.1
           upstream: v2.4.0
     artifactory:
+        - pulumi: v8.11.9
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v8.11.8
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v8.11.7
           upstream: v12.11.14
         - pulumi: v8.11.6
@@ -1167,6 +1197,18 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     auth0:
+        - pulumi: v3.58.0
+          upstream: v1.63.0
+        - pulumi: v3.57.0
+          upstream: v1.62.0
+        - pulumi: v3.56.0
+          upstream: v1.61.0
+        - pulumi: v3.55.2
+          upstream: v1.59.0
+        - pulumi: v3.55.1
+          upstream: v1.59.0
+        - pulumi: v3.55.0
+          upstream: v1.59.0
         - pulumi: v3.54.1
           upstream: v1.58.1
         - pulumi: v3.54.0
@@ -1418,6 +1460,24 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     aws:
+        - pulumi: v7.55.0
+          upstream: v6.73.0
+        - pulumi: v7.54.0
+          upstream: v6.72.0
+        - pulumi: v7.53.0
+          upstream: v6.71.0
+        - pulumi: v7.52.1
+          upstream: v6.70.0
+        - pulumi: v7.52.0
+          upstream: v6.70.0
+        - pulumi: v7.51.1
+          upstream: v6.69.1
+        - pulumi: v7.51.0
+          upstream: v6.69.0
+        - pulumi: v7.50.0
+          upstream: v6.68.0
+        - pulumi: v7.49.0
+          upstream: v6.67.0
         - pulumi: v7.48.0
           upstream: v6.66.0
         - pulumi: v7.47.0
@@ -2401,6 +2461,10 @@ bridged:
         - pulumi: v0.8.1
           error: no GitHub release
     azure:
+        - pulumi: v6.40.2
+          upstream: v4.81.0
+        - pulumi: v6.40.1
+          upstream: v4.81.0
         - pulumi: v6.40.0
           upstream: v4.81.0
         - pulumi: v6.39.0
@@ -3064,6 +3128,12 @@ bridged:
         - pulumi: v0.0.0
           error: no GitHub release
     azuread:
+        - pulumi: v6.11.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v6.11.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v6.11.0
+          upstream: v3.10.0
         - pulumi: v6.10.1
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v6.10.0
@@ -3323,6 +3393,10 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     azuredevops:
+        - pulumi: v3.16.3
+          upstream: v1.16.0
+        - pulumi: v3.16.2
+          upstream: v1.16.0
         - pulumi: v3.16.1
           upstream: v1.16.0
         - pulumi: v3.16.0
@@ -3440,6 +3514,14 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     cloudamqp:
+        - pulumi: v3.38.0
+          upstream: v1.53.0
+        - pulumi: v3.37.0
+          upstream: v1.52.0
+        - pulumi: v3.36.1
+          upstream: v1.51.0
+        - pulumi: v3.36.0
+          upstream: v1.51.0
         - pulumi: v3.35.1
           upstream: v1.50.1
         - pulumi: v3.35.0
@@ -3633,6 +3715,20 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     cloudflare:
+        - pulumi: v6.24.0
+          upstream: v5.29.0
+        - pulumi: v6.23.3
+          upstream: v5.28.1
+        - pulumi: v6.23.2
+          upstream: v5.28.1
+        - pulumi: v6.23.1
+          upstream: v5.28.1
+        - pulumi: v6.23.0
+          upstream: v5.28.0
+        - pulumi: v6.22.1
+          upstream: v5.27.0
+        - pulumi: v6.22.0
+          upstream: v5.27.0
         - pulumi: v6.21.0
           upstream: v5.25.0
         - pulumi: v6.20.0
@@ -3976,6 +4072,10 @@ bridged:
         - pulumi: v0.17.0
           error: no GitHub release
     cloudinit:
+        - pulumi: v1.6.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.6.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v1.6.2
           upstream: v2.4.1
         - pulumi: v1.6.1
@@ -4049,6 +4149,26 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     confluentcloud:
+        - pulumi: v2.92.0
+          upstream: v2.96.0
+        - pulumi: v2.91.0
+          upstream: v2.95.0
+        - pulumi: v2.90.0
+          upstream: v2.94.0
+        - pulumi: v2.89.0
+          upstream: v2.93.0
+        - pulumi: v2.88.0
+          upstream: v2.92.0
+        - pulumi: v2.87.1
+          upstream: v2.91.0
+        - pulumi: v2.87.0
+          upstream: v2.91.0
+        - pulumi: v2.86.1
+          upstream: v2.90.0
+        - pulumi: v2.86.0
+          upstream: v2.90.0
+        - pulumi: v2.85.0
+          upstream: v2.89.0
         - pulumi: v2.84.0
           upstream: v2.88.0
         - pulumi: v2.83.0
@@ -4340,6 +4460,10 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     consul:
+        - pulumi: v3.15.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v3.15.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v3.15.1
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v3.15.0
@@ -4459,6 +4583,24 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     databricks:
+        - pulumi: v1.119.0
+          upstream: v1.141.0
+        - pulumi: v1.118.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.118.0
+          upstream: v1.140.0
+        - pulumi: v1.117.1
+          upstream: v1.139.1
+        - pulumi: v1.117.0
+          upstream: v1.139.0
+        - pulumi: v1.116.0
+          upstream: v1.138.0
+        - pulumi: v1.115.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.115.0
+          upstream: v1.137.0
+        - pulumi: v1.114.0
+          upstream: v1.136.0
         - pulumi: v1.113.0
           upstream: v1.135.0
         - pulumi: v1.112.0
@@ -4750,6 +4892,26 @@ bridged:
         - pulumi: v0.4.0
           error: no GitHub release
     datadog:
+        - pulumi: v5.22.0
+          upstream: v4.32.0
+        - pulumi: v5.21.0
+          upstream: v4.31.0
+        - pulumi: v5.20.0
+          upstream: v4.30.0
+        - pulumi: v5.19.0
+          upstream: v4.29.0
+        - pulumi: v5.18.0
+          upstream: v4.28.0
+        - pulumi: v5.17.1
+          upstream: v4.27.0
+        - pulumi: v5.17.0
+          upstream: v4.27.0
+        - pulumi: v5.16.0
+          upstream: v4.26.0
+        - pulumi: v5.15.1
+          upstream: v4.25.0
+        - pulumi: v5.15.0
+          upstream: v4.25.0
         - pulumi: v5.14.0
           upstream: v4.24.0
         - pulumi: v5.13.0
@@ -5045,6 +5207,22 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     dbtcloud:
+        - pulumi: v1.11.15
+          upstream: v1.13.1
+        - pulumi: v1.11.14
+          upstream: v1.12.13
+        - pulumi: v1.11.13
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.11.12
+          error: no GitHub release
+        - pulumi: v1.11.11
+          upstream: v1.12.12
+        - pulumi: v1.11.10
+          upstream: v1.12.11
+        - pulumi: v1.11.9
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.11.8
+          upstream: v1.12.10
         - pulumi: v1.11.7
           upstream: v1.12.9
         - pulumi: v1.11.6
@@ -5168,6 +5346,20 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     digitalocean:
+        - pulumi: v4.86.0
+          upstream: v2.109.0
+        - pulumi: v4.85.0
+          upstream: v2.107.0
+        - pulumi: v4.84.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.84.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.84.0
+          upstream: v2.106.0
+        - pulumi: v4.83.0
+          upstream: v2.105.0
+        - pulumi: v4.82.0
+          upstream: v2.104.0
         - pulumi: v4.81.0
           upstream: v2.102.0
         - pulumi: v4.80.1
@@ -5505,6 +5697,10 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     dnsimple:
+        - pulumi: v5.3.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v5.3.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v5.3.1
           upstream: v2.2.1
         - pulumi: v5.3.0
@@ -5632,6 +5828,12 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     docker:
+        - pulumi: v5.3.0
+          upstream: v4.7.0
+        - pulumi: v5.2.2
+          upstream: v4.6.0
+        - pulumi: v5.2.1
+          upstream: v4.6.0
         - pulumi: v5.2.0
           upstream: v4.6.0
         - pulumi: v5.1.1
@@ -5821,6 +6023,14 @@ bridged:
         - pulumi: v0.14.0
           error: no GitHub release
     ec:
+        - pulumi: v0.14.0
+          upstream: v0.15.0
+        - pulumi: v0.13.0
+          upstream: v0.14.0
+        - pulumi: v0.12.6
+          error: no GitHub release
+        - pulumi: v0.12.5
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.12.4
           upstream: v0.13.1
         - pulumi: v0.12.3
@@ -5894,6 +6104,12 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     external:
+        - pulumi: v0.2.6
+          upstream: v2.4.2
+        - pulumi: v0.2.5
+          upstream: v2.4.2
+        - pulumi: v0.2.4
+          upstream: v2.4.2
         - pulumi: v0.2.3
           upstream: v2.4.2
         - pulumi: v0.2.2
@@ -5943,6 +6159,12 @@ bridged:
         - pulumi: v0.0.1
           upstream: v2.3.1
     f5bigip:
+        - pulumi: v3.25.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v3.25.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v3.25.0
+          upstream: v1.29.0
         - pulumi: v3.24.1
           upstream: v1.28.0
         - pulumi: v3.24.0
@@ -6126,6 +6348,12 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     fastly:
+        - pulumi: v13.0.0
+          upstream: v10.4.0
+        - pulumi: v12.8.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v12.8.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v12.8.0
           upstream: v9.8.0
         - pulumi: v12.7.0
@@ -6367,6 +6595,32 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     gcp:
+        - pulumi: v10.5.0
+          upstream: v8.12.0
+        - pulumi: v10.3.0
+          upstream: v8.11.0
+        - pulumi: v10.2.2
+          upstream: v8.9.0
+        - pulumi: v10.2.1
+          upstream: v8.9.0
+        - pulumi: v10.2.0
+          upstream: v8.7.0
+        - pulumi: v10.1.1
+          upstream: v8.6.0
+        - pulumi: v10.1.0
+          upstream: v8.6.0
+        - pulumi: v10.0.0
+          upstream: v8.5.0
+        - pulumi: v9.37.5
+          upstream: v7.46.1
+        - pulumi: v9.37.4
+          upstream: v7.46.1
+        - pulumi: v9.37.3
+          upstream: v7.46.1
+        - pulumi: v9.37.2
+          upstream: v7.46.1
+        - pulumi: v9.37.1
+          upstream: v7.46.1
         - pulumi: v9.37.0
           upstream: v7.46.1
         - pulumi: v9.36.1
@@ -7128,6 +7382,8 @@ bridged:
         - pulumi: v0.9.11
           error: no GitHub release
     github:
+        - pulumi: v6.15.1
+          upstream: v6.13.0
         - pulumi: v6.15.0
           upstream: v6.13.0
         - pulumi: v6.14.1
@@ -7375,6 +7631,14 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     gitlab:
+        - pulumi: v10.5.0
+          upstream: v19.6.0
+        - pulumi: v10.4.1
+          upstream: v19.5.0
+        - pulumi: v10.4.0
+          upstream: v19.5.0
+        - pulumi: v10.3.2
+          upstream: v19.4.1
         - pulumi: v10.3.1
           upstream: v19.4.1
         - pulumi: v10.3.0
@@ -7600,6 +7864,26 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     harness:
+        - pulumi: v0.17.9
+          upstream: v0.47.8
+        - pulumi: v0.17.8
+          upstream: v0.47.7
+        - pulumi: v0.17.7
+          upstream: v0.47.6
+        - pulumi: v0.17.6
+          upstream: v0.47.5
+        - pulumi: v0.17.5
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v0.17.4
+          upstream: v0.47.3
+        - pulumi: v0.17.3
+          upstream: v0.47.2
+        - pulumi: v0.17.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v0.17.1
+          upstream: v0.47.1
+        - pulumi: v0.17.0
+          upstream: v0.47.0
         - pulumi: v0.16.9
           upstream: v0.45.9
         - pulumi: v0.16.8
@@ -7801,6 +8085,16 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     hcloud:
+        - pulumi: v1.43.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.43.3
+          upstream: v1.70.2
+        - pulumi: v1.43.2
+          upstream: v1.70.1
+        - pulumi: v1.43.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.43.0
+          upstream: v1.70.0
         - pulumi: v1.42.0
           upstream: v1.69.0
         - pulumi: v1.41.0
@@ -7974,6 +8268,14 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     http:
+        - pulumi: v0.3.7
+          upstream: v3.6.3
+        - pulumi: v0.3.6
+          upstream: v3.6.3
+        - pulumi: v0.3.5
+          upstream: v3.6.3
+        - pulumi: v0.3.4
+          upstream: v3.6.2
         - pulumi: v0.3.3
           upstream: v3.6.2
         - pulumi: v0.3.2
@@ -8019,6 +8321,14 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     ise:
+        - pulumi: v0.6.4
+          upstream: v0.5.2
+        - pulumi: v0.6.3
+          upstream: v0.5.2
+        - pulumi: v0.6.2
+          upstream: v0.5.1
+        - pulumi: v0.6.1
+          upstream: v0.5.1
         - pulumi: v0.6.0
           upstream: v0.5.0
         - pulumi: v0.5.1
@@ -8092,6 +8402,12 @@ bridged:
         - pulumi: v0.1.0
           upstream: v0.2.1
     junipermist:
+        - pulumi: v0.13.2
+          upstream: v0.11.1
+        - pulumi: v0.13.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v0.13.0
+          upstream: v0.11.0
         - pulumi: v0.12.0
           upstream: v0.10.0
         - pulumi: v0.11.2
@@ -8235,6 +8551,12 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     kafka:
+        - pulumi: v3.13.5
+          upstream: v0.13.2
+        - pulumi: v3.13.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v3.13.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v3.13.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v3.13.1
@@ -8372,6 +8694,14 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     keycloak:
+        - pulumi: v6.15.0
+          error: inferred upstream version v5.11.0 is not available from the Terraform registry
+        - pulumi: v6.14.2
+          error: inferred upstream version v5.10.0 is not available from the Terraform registry
+        - pulumi: v6.14.1
+          error: inferred upstream version v5.10.0 is not available from the Terraform registry
+        - pulumi: v6.14.0
+          error: inferred upstream version v5.10.0 is not available from the Terraform registry
         - pulumi: v6.13.0
           error: inferred upstream version v5.9.0 is not available from the Terraform registry
         - pulumi: v6.12.0
@@ -8509,6 +8839,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     kong:
+        - pulumi: v4.6.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.6.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v4.6.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v4.6.1
@@ -8594,6 +8928,16 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     linode:
+        - pulumi: v6.10.0
+          upstream: v4.10.0
+        - pulumi: v6.9.0
+          upstream: v4.9.0
+        - pulumi: v6.8.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v6.8.0
+          upstream: v4.8.0
+        - pulumi: v6.7.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v6.7.0
           upstream: v4.7.0
         - pulumi: v6.6.0
@@ -8897,6 +9241,10 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     mailgun:
+        - pulumi: v3.9.3
+          upstream: v0.10.0
+        - pulumi: v3.9.2
+          upstream: v0.10.0
         - pulumi: v3.9.1
           upstream: v0.10.0
         - pulumi: v3.9.0
@@ -8980,6 +9328,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     meraki:
+        - pulumi: v0.5.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v0.5.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.5.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.5.1
@@ -9120,6 +9472,14 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     mongodbatlas:
+        - pulumi: v4.19.0
+          upstream: v2.21.0
+        - pulumi: v4.18.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.18.0
+          upstream: v2.20.1
+        - pulumi: v4.17.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v4.17.0
           upstream: v2.19.0
         - pulumi: v4.16.0
@@ -9353,6 +9713,40 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     newrelic:
+        - pulumi: v5.81.2
+          upstream: v3.102.2
+        - pulumi: v5.81.1
+          upstream: v3.102.1
+        - pulumi: v5.81.0
+          upstream: v3.102.0
+        - pulumi: v5.80.8
+          upstream: v3.101.12
+        - pulumi: v5.80.7
+          upstream: v3.101.11
+        - pulumi: v5.80.6
+          upstream: v3.101.10
+        - pulumi: v5.80.5
+          upstream: v3.101.8
+        - pulumi: v5.80.4
+          upstream: v3.101.6
+        - pulumi: v5.80.3
+          upstream: v3.101.3
+        - pulumi: v5.80.2
+          upstream: v3.101.2
+        - pulumi: v5.80.1
+          upstream: v3.101.1
+        - pulumi: v5.80.0
+          upstream: v3.101.0
+        - pulumi: v5.79.5
+          upstream: v3.100.5
+        - pulumi: v5.79.4
+          upstream: v3.100.5
+        - pulumi: v5.79.3
+          upstream: v3.100.4
+        - pulumi: v5.79.2
+          upstream: v3.100.3
+        - pulumi: v5.79.1
+          upstream: v3.100.2
         - pulumi: v5.79.0
           upstream: v3.100.1
         - pulumi: v5.78.1
@@ -9820,6 +10214,8 @@ bridged:
         - pulumi: v0.17.1
           error: no GitHub release
     nomad:
+        - pulumi: v2.6.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v2.6.1
           upstream: v2.6.1
         - pulumi: v2.6.0
@@ -9875,6 +10271,10 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     ns1:
+        - pulumi: v3.10.3
+          upstream: v2.9.0
+        - pulumi: v3.10.2
+          upstream: v2.9.0
         - pulumi: v3.10.1
           upstream: v2.9.0
         - pulumi: v3.10.0
@@ -10016,6 +10416,12 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     "null":
+        - pulumi: v0.2.6
+          upstream: v3.3.2
+        - pulumi: v0.2.5
+          upstream: v3.3.2
+        - pulumi: v0.2.4
+          upstream: v3.3.2
         - pulumi: v0.2.3
           upstream: v3.3.2
         - pulumi: v0.2.2
@@ -10059,6 +10465,24 @@ bridged:
         - pulumi: v0.0.1
           error: 'failed to parse version from release notes: no upstream version found in commit message'
     oci:
+        - pulumi: v5.9.0
+          upstream: v9.15.0
+        - pulumi: v5.8.0
+          upstream: v9.14.0
+        - pulumi: v5.7.0
+          upstream: v9.13.0
+        - pulumi: v5.6.0
+          error: inferred upstream version v9.12.0 is not available from the Terraform registry
+        - pulumi: v5.5.1
+          upstream: v9.11.0
+        - pulumi: v5.5.0
+          upstream: v9.11.0
+        - pulumi: v5.4.0
+          upstream: v9.10.0
+        - pulumi: v5.3.1
+          upstream: v9.9.0
+        - pulumi: v5.3.0
+          upstream: v9.9.0
         - pulumi: v5.2.0
           upstream: v9.8.0
         - pulumi: v5.1.0
@@ -10356,6 +10780,12 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     okta:
+        - pulumi: v7.1.0
+          upstream: v7.1.0
+        - pulumi: v7.0.2
+          upstream: v7.0.0
+        - pulumi: v7.0.1
+          upstream: v7.0.0
         - pulumi: v7.0.0
           upstream: v7.0.0
         - pulumi: v6.11.0
@@ -10615,6 +11045,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     openstack:
+        - pulumi: v5.5.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v5.5.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v5.5.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v5.5.1
@@ -10824,6 +11258,10 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     opsgenie:
+        - pulumi: v1.4.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.4.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v1.4.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v1.4.1
@@ -10935,6 +11373,12 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     pagerduty:
+        - pulumi: v4.37.1
+          upstream: v3.37.0
+        - pulumi: v4.37.0
+          upstream: v3.37.0
+        - pulumi: v4.36.1
+          upstream: v3.36.0
         - pulumi: v4.36.0
           upstream: v3.36.0
         - pulumi: v4.35.0
@@ -11228,6 +11672,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     postgresql:
+        - pulumi: v3.18.3
+          upstream: v1.27.0
+        - pulumi: v3.18.2
+          upstream: v1.27.0
         - pulumi: v3.18.1
           upstream: v1.27.0
         - pulumi: v3.18.0
@@ -11373,6 +11821,10 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     rabbitmq:
+        - pulumi: v3.5.4
+          upstream: v1.10.1
+        - pulumi: v3.5.3
+          upstream: v1.10.1
         - pulumi: v3.5.2
           upstream: v1.10.1
         - pulumi: v3.5.1
@@ -11458,6 +11910,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     rancher2:
+        - pulumi: v13.0.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v13.0.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v13.0.0
           upstream: v15.1.2
         - pulumi: v12.1.1
@@ -11623,6 +12079,14 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     random:
+        - pulumi: v4.21.6
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.21.5
+          error: no GitHub release
+        - pulumi: v4.21.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.21.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v4.21.2
           upstream: v3.9.1
         - pulumi: v4.21.1
@@ -11818,6 +12282,14 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     sdwan:
+        - pulumi: v0.10.0
+          upstream: v0.12.0
+        - pulumi: v0.9.7
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v0.9.6
+          upstream: v0.11.7
+        - pulumi: v0.9.5
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.9.4
           upstream: v0.11.6
         - pulumi: v0.9.3
@@ -11877,6 +12349,14 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     signalfx:
+        - pulumi: v7.31.0
+          upstream: v9.36.0
+        - pulumi: v7.30.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v7.30.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v7.30.1
+          upstream: v9.35.1
         - pulumi: v7.30.0
           upstream: v9.35.0
         - pulumi: v7.29.0
@@ -12104,6 +12584,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     slack:
+        - pulumi: v0.5.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v0.5.3
+          error: no GitHub release
         - pulumi: v0.5.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.5.1
@@ -12159,6 +12643,16 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     snowflake:
+        - pulumi: v2.23.0
+          error: inferred upstream version v2.23.0 is not available from the Terraform registry
+        - pulumi: v2.22.2
+          error: inferred upstream version v2.22.1 is not available from the Terraform registry
+        - pulumi: v2.22.1
+          error: inferred upstream version v2.22.0 is not available from the Terraform registry
+        - pulumi: v2.22.0
+          error: inferred upstream version v2.22.0 is not available from the Terraform registry
+        - pulumi: v2.21.1
+          error: inferred upstream version v2.21.0 is not available from the Terraform registry
         - pulumi: v2.21.0
           error: inferred upstream version v2.21.0 is not available from the Terraform registry
         - pulumi: v2.20.0
@@ -12420,6 +12914,20 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     splunk:
+        - pulumi: v1.5.4
+          upstream: v1.6.3
+        - pulumi: v1.5.3
+          upstream: v1.6.2
+        - pulumi: v1.5.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.5.1
+          upstream: v1.6.1
+        - pulumi: v1.5.0
+          upstream: v1.6.0
+        - pulumi: v1.4.7
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.4.6
+          upstream: v1.5.8
         - pulumi: v1.4.5
           upstream: v1.5.7
         - pulumi: v1.4.4
@@ -12523,6 +13031,14 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     spotinst:
+        - pulumi: v3.140.0
+          upstream: v1.243.0
+        - pulumi: v3.139.0
+          upstream: v1.242.0
+        - pulumi: v3.138.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v3.138.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v3.138.2
           upstream: v1.241.2
         - pulumi: v3.138.1
@@ -12958,6 +13474,14 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     tailscale:
+        - pulumi: v0.30.0
+          upstream: v0.30.0
+        - pulumi: v0.29.4
+          upstream: v0.29.3
+        - pulumi: v0.29.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v0.29.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.29.1
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.29.0
@@ -13059,6 +13583,10 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     tls:
+        - pulumi: v5.6.3
+          upstream: v4.4.2
+        - pulumi: v5.6.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v5.6.1
           upstream: v4.4.1
         - pulumi: v5.6.0
@@ -13210,6 +13738,14 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     vault:
+        - pulumi: v7.15.0
+          upstream: v5.14.0
+        - pulumi: v7.14.1
+          upstream: v5.13.0
+        - pulumi: v7.14.0
+          upstream: v5.13.0
+        - pulumi: v7.13.1
+          upstream: v5.12.0
         - pulumi: v7.13.0
           upstream: v5.12.0
         - pulumi: v7.12.0
@@ -13415,6 +13951,12 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     venafi:
+        - pulumi: v1.13.5
+          upstream: v0.24.2
+        - pulumi: v1.13.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v1.13.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v1.13.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v1.13.1
@@ -13506,6 +14048,14 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     vsphere:
+        - pulumi: v4.19.0
+          error: inferred upstream version v2.18.0 is not available from the Terraform registry
+        - pulumi: v4.18.4
+          error: inferred upstream version v2.17.2 is not available from the Terraform registry
+        - pulumi: v4.18.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v4.18.2
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v4.18.1
           error: inferred upstream version v2.17.1 is not available from the Terraform registry
         - pulumi: v4.18.0
