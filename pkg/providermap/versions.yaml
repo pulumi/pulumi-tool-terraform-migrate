@@ -1462,6 +1462,8 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     aws:
+        - pulumi: v7.56.0
+          upstream: v6.74.0
         - pulumi: v7.55.0
           upstream: v6.73.0
         - pulumi: v7.54.0
@@ -4896,6 +4898,8 @@ bridged:
         - pulumi: v0.4.0
           error: no GitHub release
     datadog:
+        - pulumi: v5.23.0
+          upstream: v4.33.0
         - pulumi: v5.22.0
           upstream: v4.32.0
         - pulumi: v5.21.0
@@ -5211,6 +5215,8 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     dbtcloud:
+        - pulumi: v1.11.16
+          upstream: v1.13.2
         - pulumi: v1.11.15
           upstream: v1.13.1
         - pulumi: v1.11.14
@@ -5350,6 +5356,8 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     digitalocean:
+        - pulumi: v4.87.0
+          upstream: v2.111.0
         - pulumi: v4.86.0
           upstream: v2.109.0
         - pulumi: v4.85.0
@@ -6110,6 +6118,8 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     external:
+        - pulumi: v0.2.7
+          upstream: v2.4.2
         - pulumi: v0.2.6
           upstream: v2.4.2
         - pulumi: v0.2.5
@@ -8420,6 +8430,8 @@ bridged:
         - pulumi: v0.1.0
           upstream: v0.2.1
     junipermist:
+        - pulumi: v0.14.0
+          upstream: v0.12.0
         - pulumi: v0.13.2
           upstream: v0.11.1
         - pulumi: v0.13.1
@@ -10438,6 +10450,8 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     "null":
+        - pulumi: v0.2.7
+          upstream: v3.3.2
         - pulumi: v0.2.6
           upstream: v3.3.2
         - pulumi: v0.2.5
@@ -10487,6 +10501,8 @@ bridged:
         - pulumi: v0.0.1
           error: 'failed to parse version from release notes: no upstream version found in commit message'
     oci:
+        - pulumi: v5.10.0
+          upstream: v9.16.0
         - pulumi: v5.9.0
           upstream: v9.15.0
         - pulumi: v5.8.0
@@ -13983,6 +13999,8 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     venafi:
+        - pulumi: v1.14.0
+          upstream: v0.25.0
         - pulumi: v1.13.5
           upstream: v0.24.2
         - pulumi: v1.13.4
