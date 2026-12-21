@@ -1197,6 +1197,8 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     auth0:
+        - pulumi: v3.60.0
+          upstream: v1.65.0
         - pulumi: v3.59.0
           upstream: v1.64.0
         - pulumi: v3.58.0
@@ -1462,6 +1464,10 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     aws:
+        - pulumi: v7.58.0
+          upstream: v6.75.0
+        - pulumi: v7.57.0
+          upstream: v6.74.0
         - pulumi: v7.56.0
           upstream: v6.74.0
         - pulumi: v7.55.0
@@ -3132,6 +3138,10 @@ bridged:
         - pulumi: v0.0.0
           error: no GitHub release
     azuread:
+        - pulumi: v6.11.4
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
+        - pulumi: v6.11.3
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v6.11.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v6.11.1
@@ -4155,6 +4165,8 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     confluentcloud:
+        - pulumi: v2.93.0
+          upstream: v2.97.0
         - pulumi: v2.92.0
           upstream: v2.96.0
         - pulumi: v2.91.0
@@ -4898,6 +4910,8 @@ bridged:
         - pulumi: v0.4.0
           error: no GitHub release
     datadog:
+        - pulumi: v5.24.0
+          upstream: v4.34.0
         - pulumi: v5.23.0
           upstream: v4.33.0
         - pulumi: v5.22.0
@@ -5356,6 +5370,8 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     digitalocean:
+        - pulumi: v4.88.0
+          upstream: v2.113.0
         - pulumi: v4.87.0
           upstream: v2.111.0
         - pulumi: v4.86.0
@@ -6175,6 +6191,8 @@ bridged:
         - pulumi: v0.0.1
           upstream: v2.3.1
     f5bigip:
+        - pulumi: v3.26.0
+          upstream: v1.30.0
         - pulumi: v3.25.2
           error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v3.25.1
@@ -6364,6 +6382,8 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     fastly:
+        - pulumi: v13.2.0
+          upstream: v10.6.0
         - pulumi: v13.1.0
           upstream: v10.5.0
         - pulumi: v13.0.0
@@ -7655,6 +7675,8 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     gitlab:
+        - pulumi: v10.6.0
+          upstream: v19.7.0
         - pulumi: v10.5.0
           upstream: v19.6.0
         - pulumi: v10.4.1
@@ -7888,6 +7910,10 @@ bridged:
         - pulumi: v0.18.0
           error: no GitHub release
     harness:
+        - pulumi: v0.18.2
+          upstream: v0.48.2
+        - pulumi: v0.18.1
+          upstream: v0.48.1
         - pulumi: v0.18.0
           upstream: v0.48.0
         - pulumi: v0.17.9
@@ -8111,6 +8137,8 @@ bridged:
         - pulumi: v0.0.1
           error: no GitHub release
     hcloud:
+        - pulumi: v1.45.0
+          upstream: v1.72.0
         - pulumi: v1.44.0
           upstream: v1.71.0
         - pulumi: v1.43.4
@@ -8430,6 +8458,10 @@ bridged:
         - pulumi: v0.1.0
           upstream: v0.2.1
     junipermist:
+        - pulumi: v0.14.2
+          upstream: v0.12.1
+        - pulumi: v0.14.1
+          error: 'failed to parse version from release notes: no upstream version found in commit message'
         - pulumi: v0.14.0
           upstream: v0.12.0
         - pulumi: v0.13.2
@@ -9745,6 +9777,12 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     newrelic:
+        - pulumi: v5.83.1
+          upstream: v3.104.2
+        - pulumi: v5.83.0
+          upstream: v3.104.0
+        - pulumi: v5.82.0
+          error: inferred upstream version v3.103.0 is not available from the Terraform registry
         - pulumi: v5.81.3
           upstream: v3.102.4
         - pulumi: v5.81.2
@@ -11083,6 +11121,8 @@ bridged:
         - pulumi: v1.0.0
           error: no GitHub release
     openstack:
+        - pulumi: v5.7.0
+          upstream: v3.6.0
         - pulumi: v5.6.0
           upstream: v3.5.1
         - pulumi: v5.5.4
@@ -11413,6 +11453,8 @@ bridged:
         - pulumi: v0.1.0
           error: no GitHub release
     pagerduty:
+        - pulumi: v4.38.0
+          upstream: v3.38.0
         - pulumi: v4.37.1
           upstream: v3.37.0
         - pulumi: v4.37.0
